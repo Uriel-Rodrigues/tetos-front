@@ -78,8 +78,8 @@ const ImoveisTipo = () => {
 
     return ( 
         <div>
-            <div className="flex justify-between items-center mb-4">
-                <h1 className="text-3xl font-bold">Tipos de imovel</h1>
+            <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mb-4">
+                <h1 className="text-3xl font-bold mb-5">Tipos de imovel</h1>
                 <Button 
                     type="primary"
                     icon={<LuPlus/>}

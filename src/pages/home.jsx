@@ -35,14 +35,12 @@ const Home = () => {
 
     return ( 
         <section>
-            <div className=" flex gap-4 mb-5">
+            <div className=" md:flex gap-4 mb-5">
                 <div className="flex items-center gap-3 mb-2">
                     <BiHome className="h-full w-10 fill-blue-500" />
                     <h1 className="font-bold text-3xl text-blue-500">Home</h1>
                 </div>
-                <div>
-                    <h1 className="font-bold text-3xl text-blue-500">-</h1>
-                </div>
+
                 <div className="font text-3xl text-blue-700">
                     <h1>Seja bem Vindo(a) <span className="text-3xl text-blue-700">
                         {`${usuario.nome?.charAt(0).toUpperCase()+ usuario.nome?.slice(1) } !`}
@@ -52,7 +50,7 @@ const Home = () => {
 
             <div>
                 <h1 className="text-xl text-blue-500 mb-2">Por onde gostaria de começar? </h1>
-                <div className="flex justify-around mb-10">
+                <div className=" flex lg:flex-row md:justify-around flex-col mb-10 gap-5">
                     <Button
                         type="primary"
                         size="large"
@@ -110,7 +108,7 @@ const Home = () => {
 
                 <Card>
                     <Flex align="center" gap={16}>
-                        <BiBuildings  className="h-full w-10 fill-blue-500" />
+                        <BiBuildings className="h-full w-10 fill-blue-500" />
                         <Statistic
                             title="Imoveis"
                             value={totalImoveis}

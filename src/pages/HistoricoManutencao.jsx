@@ -80,8 +80,8 @@ const HistoricoManutencao = () => {
 
     return ( 
         <div>
-            <div className="flex justify-between items-center mb-4">
-                <h1 className="text-3xl font-bold">Historico de Manutenção</h1>
+            <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mb-4">
+                <h1 className="text-3xl font-bold mb-5">Historico de Manutenção</h1>
                 <Button 
                     type="primary"
                     icon={<LuPlus/>}
@@ -103,10 +103,12 @@ const HistoricoManutencao = () => {
                     <Table.Column
                         title="Valor"
                         dataIndex="valor"
+                        responsive={["lg", "md"]}
                     />
                     <Table.Column
                         title="Data"
                         dataIndex="data"
+                        responsive={["lg", "md"]}
                     />
                     <Table.Column
                         title="Ações"

@@ -87,8 +87,8 @@ const Locatarios = () => {
 
     return ( 
         <div>
-            <div className="flex justify-between items-center mb-4">
-                <h1 className="text-3xl font-bold">Locatarios</h1>
+            <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mb-4">
+                <h1 className="text-3xl font-bold mb-5">Locatarios</h1>
                 <Button 
                     type="primary"
                     icon={<LuPlus/>}
@@ -110,10 +110,12 @@ const Locatarios = () => {
                     <Table.Column
                         title="Telefone"
                         dataIndex="telefone"
+                        responsive={["sm"]}
                     />
                     <Table.Column
                         title="CPF/CNPJ"
                         dataIndex="cpf_cnpj"
+                        responsive={["sm"]}
                     />
                     <Table.Column
                         title="Ações"

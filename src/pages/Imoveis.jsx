@@ -129,8 +129,8 @@ const Imoveis = () => {
 
     return ( 
         <div>
-            <div className="flex justify-between items-center mb-4">
-                <h1 className="text-3xl font-bold">Imóveis</h1>
+            <div className="flex flex-col lg:flex-row  lg:justify-between lg:items-center mb-4">
+                <h1 className="text-3xl font-bold mb-5">Imóveis</h1>
                 <Button 
                     type="primary"
                     icon={<LuPlus/>}
@@ -167,40 +167,43 @@ const Imoveis = () => {
                         render = {(_, linha) => (
                             `${linha.logradouro} ${linha.numero} ${linha?.complemento ? linha.complemento : ""}, ${linha.bairro}, ${linha.cidade}- ${linha.estado}`
                         )}
+                        responsive={["lg", "md"]}
                     />
 
                     <Table.column 
                         title = " Quartos"
                         dataIndex = "quartos"
                         align="center"
+                        responsive={["lg"]}
+
                     />
 
                     <Table.column 
                         title = " Banheiros"
                         dataIndex = "banheiros"
                         align="center"
+                        response={["lg"]}
+                        responsive={["lg"]}
                     />
 
                     <Table.column 
                         title = " Garagens"
                         render = {(_, linha) => (linha.garagens ? linha.garagens : "---")}
+                        responsive={["lg"]}
                     />
 
-                    <Table.column 
-                        title = " Quartos"
-                        dataIndex = "quartos"
-                        align="center"
-                    />
 
                     <Table.column 
                         title = "Tipo"
                         dataIndex = {["imoveis_tipo", "nome"]}
                         align="center"
+                        responsive={["lg"]}
                     />
 
                     <Table.column 
                         title = "Locatario"
                         render = {(_, linha) => (linha.locatario ? linha.locatario.nome : "Disponivel")}
+                        responsive={["lg"]}
                     />
 
                     <Table.Column

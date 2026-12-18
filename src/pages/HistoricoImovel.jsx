@@ -83,8 +83,8 @@ const HistoricoImovel = () => {
 
     return ( 
         <div>
-            <div className="flex justify-between items-center mb-4">
-                <h1 className="text-3xl font-bold">Hitorico de Imoveis</h1>
+            <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mb-4">
+                <h1 className="text-3xl font-bold mb-5">Hitorico de Imoveis</h1>
                 <Button 
                     type="primary"
                     icon={<LuPlus/>}
@@ -106,26 +106,27 @@ const HistoricoImovel = () => {
                     <Table.Column
                         title="Data de Entrada"
                         dataIndex="data_entrada"
+                        responsive={["lg", "md"]}
                     />
                     <Table.Column
                         title="Data de Saida"
                         dataIndex="data_saida"
+                        responsive={["lg", "md"]}
                     />
                     <Table.Column
                         title="Valor do Aluguel"
                         dataIndex="valor_aluguel"
+                        responsive={["lg"]}
                     />
                     <Table.Column
                         title="Valor do iptu"
                         dataIndex="valor_iptu"
+                        responsive={["lg"]}
                     />
                     <Table.Column
                         title="Valor do Condominio"
                         dataIndex="valor_condominio"
-                    />
-                    <Table.Column
-                        title="Valor do iptu"
-                        dataIndex="valor_iptu"
+                        responsive={["lg"]}
                     />
 
                     <Table.Column
